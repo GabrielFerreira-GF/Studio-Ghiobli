@@ -1,0 +1,217 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f6f2ef; /* fundo bege claro */
+    color: #333;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* CONTAINER GERAL */
+.container {
+    display: flex;
+    width: 100%;
+}
+
+/* ========== MENU LATERAL MODERNO ========== */
+.sidebar {
+    width: 260px;
+    background-color: #0066d0; /* marrom escuro */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    box-shadow: 4px 0 12px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 1;
+}
+
+.sidebar img {
+    width: 90px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,0.2));
+}
+
+.sidebar h1 {
+    font-size: 22px;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 600;
+    color: #fff9f3;
+    letter-spacing: 1px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 12px 18px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    display: block;
+    position: relative;
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.sidebar img {
+    width: 130px; /* Aumentado de 90px para 130px */
+    margin-bottom: 20px;
+    filter: drop-shadow(0 2px 2px rgba(0,0,0,0.2));
+}
+
+
+.sidebar nav a:hover::before {
+    width: 100%;
+}
+
+.sidebar nav a:hover {
+    transform: translateX(5px);
+}
+
+/* ========== CONTEÚDO PRINCIPAL ========== */
+main {
+    flex: 1;
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: #f6f2ef;
+}
+
+/* FORMULÁRIO GHIBLI */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 650px;
+    transition: transform 0.3s;
+}
+
+.form-container:hover {
+    transform: scale(1.01);
+}
+
+.form-container h2 {
+    color: #284f97;
+    margin-bottom: 20px;
+    font-size: 24px;
+    border-bottom: 2px solid #aecaf5;
+    padding-bottom: 10px;
+}
+
+#filmForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#filmInput {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #a9d3f8;
+    background-color: #fcf8f5;
+}
+
+button {
+    padding: 12px;
+    background-color: #0066d0;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #6491ea;
+    transform: scale(1.02);
+}
+
+#result {
+    margin-top: 20px;
+}
+
+/* RESULTADO */
+.result-card {
+    padding: 20px;
+    border-left: 5px solid #2060a4;
+    background-color: #fffefc;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.result-card h3 {
+    margin-bottom: 10px;
+    color: #4483e2;
+}
+
+.result-card p {
+    margin: 6px 0;
+}
+
+/* RODAPÉ */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0066d0;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* === FUNDO TRANSLÚCIDO COM EFEITO DE VIDRO === */
+main {
+    background-color: rgba(255, 255, 255, 0.6); /* translúcido */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border-radius: 12px;
+    margin: 20px;
+}
+
+/* === MENU LATERAL RETRÁTIL === */
+.sidebar {
+    width: 70px;
+    transition: width 0.4s ease;
+    overflow: hidden;
+    align-items: center;
+}
+
+.sidebar:hover {
+    width: 260px;
+}
+
+.sidebar h1,
+.sidebar nav a {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+.sidebar:hover h1,
+.sidebar:hover nav a {
+    opacity: 1;
+}

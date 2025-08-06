@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Ghibli - Buscador de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+            <img src="https://studioghibli.com.br/wp-content/uploads/2008/07/Studio-Ghibli-Logo.jpg" alt="Logo Studio Ghibli">
+            <h1>Studio Ghibli</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Filmes</a></li>
+                    <li><a href="#">Sobre</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main>
+            <section class="form-container">
+                <h2>Busque um Filme</h2>
+                <form id="filmForm">
+                    <input type="text" id="filmInput" placeholder="Digite o nome exato do filme">
+                    <button type="submit">Buscar</button>
+                </form>
+                <div id="result"></div>
+            </section>
+        </main>
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2025 Studio Ghibli Fanpage | Desenvolvido por Você</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
